@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260" fill="none">
+  <circle cx="183" cy="130" r="104" fill="#E9F7F1"/>
+  <circle cx="183" cy="130" r="83" stroke="#B7DFD0" stroke-dasharray="4 8"/>
+  <path d="M174 208c2-48 0-91-8-145" stroke="#3B9977" stroke-width="7" stroke-linecap="round"/>
+  <path d="M168 151c-48 3-68-22-68-48 40-3 65 15 68 48Z" fill="#73C99E"/>
+  <path d="M171 177c48 2 72-20 75-48-40-5-67 13-75 48Z" fill="#4EB58B"/>
+  <path d="M164 124c-33-15-42-42-30-65 31 12 45 34 30 65Z" fill="#94D79A"/>
+  <path d="M170 145c34-16 43-42 30-66-31 13-44 35-30 66Z" fill="#60C6A0"/>
+  <path d="M146 229h79" stroke="#718A79" stroke-width="7" stroke-linecap="round"/>
+  <path d="M150 225c-8-9-12-19-12-30h51c0 11-4 21-12 30" fill="#A987D7"/>
+  <circle cx="268" cy="85" r="32" fill="#F5E9FF" stroke="#A68BD6" stroke-width="3"/>
+  <circle cx="268" cy="85" r="12" fill="#9A78C7"/><circle cx="258" cy="76" r="4" fill="#D1B6EF"/>
+  <circle cx="280" cy="92" r="5" fill="#D1B6EF"/>
+  <path d="M268 53v-8m0 80v-8m32-32h8m-80 0h8m55-23 6-6m-57 57 6-6m45 0 6 6m-57-57 6 6" stroke="#A68BD6" stroke-width="3" stroke-linecap="round"/>
+  <path d="m86 94 8 12 14-1-8 12 5 13-13-5-11 8 1-14-11-9 14-3 1-13Z" fill="#F2BD62"/>
+  <circle cx="95" cy="174" r="6" fill="#72BCE0"/><circle cx="286" cy="168" r="7" fill="#F2BD62"/>
+</svg>

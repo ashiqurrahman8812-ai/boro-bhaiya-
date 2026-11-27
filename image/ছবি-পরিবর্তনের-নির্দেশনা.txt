@@ -1,0 +1,11 @@
+ছবি নিজে পরিবর্তন করার নিয়ম
+
+সব ছবি এই image ফোল্ডারে রাখা হয়েছে।
+
+Altaf Hossian-এর আসল ছবি যোগ করতে:
+1. ছবিটি image ফোল্ডারে রাখুন, যেমন altaf-hossian.jpg।
+2. index.html-এ image/altaf-hossian-placeholder.svg খুঁজে image/altaf-hossian.jpg লিখুন।
+3. js/script.js-এর teachers তালিকায় photo: "image/altaf-hossian-placeholder.svg" বদলে photo: "image/altaf-hossian.jpg" লিখুন।
+
+অন্য ছবিগুলোও image ফোল্ডারে রেখে HTML-এর সংশ্লিষ্ট img ট্যাগে src-এর ফাইলের নাম বদলান।
+ছবির ফাইলের নাম ও extension (যেমন .jpg, .png, .webp) ঠিক রাখতে হবে।
